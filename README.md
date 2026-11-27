@@ -167,8 +167,8 @@ Use: Analyze (deals), Screen (sponsors), Automate (outreach). Lever: commercial,
 
 - **Playbook or agent, and why.** A playbook with model steps inside; anything that can do harm (volume, recipients, figures, deal values) is code.
 - **How it was built.** A 29 Jul overnight review with a skeptic pass: 50 findings, 49 fixed.
-- **How it's checked.** 33 tests (`npm test`) show each guardrail refuses on its own. GitHub Actions runs the type check and tests on every push. Next: an adversarial number set.
-- **Limits.** The number check skips numbers in words and small integers; model steps have no labelled eval. See [Limits](#limits).
+- **How it's checked.** 47 tests (`npm test`) show each guardrail refuses on its own. GitHub Actions runs the type check and tests on every push. Next: an adversarial number set.
+- **Limits.** The number check reads scale words and shorthand ("1.5 million", "$2M", "250K", "€3m"), percent in signs or words, currency in signs or words, and numbers spelled out from ten up ("twelve", "a dozen"), and matches each against research in one canonical form, so "$2M" matches "$2,000,000". It still skips small integers and numbers spelled out below ten unless they carry a unit or a scale, reads only the top of a range ("two to three million" is checked as three million), and misses ordinals and currency codes written before the number ("USD 5"). Model steps have no labelled eval. See [Limits](#limits).
 
 How I build with AI: [github.com/anader298/how-i-build-with-ai](https://github.com/anader298/how-i-build-with-ai)
 
