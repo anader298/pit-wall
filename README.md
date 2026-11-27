@@ -8,7 +8,7 @@ Mapping the paddock as a market. Pit Wall holds one usable profile of every part
 2. **B2B deals inside the paddock.** Pairs the family businesses already behind the cars, so they buy and sell from each other and the savings fund their seats.
 3. **Driver finder.** Lets teams search every driver, the money behind each seat, and a professional route to whoever holds it, to find their next driver.
 
-Created for one race program heading into the Indy 500, across IndyCar and IMSA, and licensed to other programs since.
+Built for one race program heading into the Indy 500, across IndyCar and IMSA; other programs have licensed it since.
 
 **Case study:** [dandoungroup.com/case-studies/#pit-wall](https://dandoungroup.com/case-studies/#pit-wall) · **Live app:** [pitwall.dandoungroup.com](https://pitwall.dandoungroup.com/) (private, login required)
 
@@ -41,7 +41,7 @@ Two questions had the same shape:
 
 **Tool three: driver finder.** Five driver lists over the same profiles (all, sports car, open wheel, US-based, international), so teams can find their next driver and the partners behind them.
 
-**Licensed.** Built for one program and licensed to other programs since.
+**Licensed.** Built for one program; other programs have licensed it since.
 
 **Talent.** Driver lists with wealth shown as verified or as a labelled scenario.
 
@@ -120,7 +120,7 @@ From the engagement, July to October 2026:
 - Four gates and a five-axis score replaced a size-sorted list, so the companies at the top can actually sign.
 - One fleet tire deal brokered between two drivers' family businesses and the series tire sponsor, with the savings split back into both racing programs.
 - About 125 sends a day of warmed capacity across the program's own domains, with DNS, warm-up and bounce gates that set a cap to zero on their own.
-- All three tools licensed to other programs.
+- Built for one program; other programs have licensed the three tools since.
 
 Full write-up: [dandoungroup.com/case-studies/#pit-wall](https://dandoungroup.com/case-studies/#pit-wall)
 
